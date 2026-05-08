@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Django Website</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        nav{
+            background:#222;
+            padding:20px;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:orange;
+        }
+
+        .container{
+            width:80%;
+            margin:auto;
+            min-height:80vh;
+            padding:40px 0;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        h1{
+            margin-bottom:20px;
+            color:#222;
+        }
+
+        p{
+            font-size:18px;
+            line-height:30px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <nav>
+
+        <a href="/">Home</a>
+
+        <a href="/about/">About</a>
+
+        <a href="/contact/">Contact</a>
+
+    </nav>
+
+    <div class="container">
+
+        {% block content %}
+
+        {% endblock %}
+
+    </div>
+
+    <footer>
+
+        <p>My Django Website</p>
+
+    </footer>
+
+</body>
+</html>
